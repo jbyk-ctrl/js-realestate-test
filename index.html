@@ -163,6 +163,35 @@
     .ct .tate-mini{display:none}
     footer{flex-direction:column;gap:4px}
   }
+
+  /* ---- desktop refinement: centered measure & calmer type ---- */
+  @media (min-width:861px){
+    :root{--gut:max(7vw,calc((100vw - 1160px)/2))}
+    .msg,.scn,.svc,.ct{padding-left:var(--gut);padding-right:var(--gut)}
+    footer{padding-left:var(--gut);padding-right:var(--gut)}
+    .msg{padding-top:16vh;padding-bottom:16vh;column-gap:28px}
+    .scn{column-gap:28px;padding-bottom:18vh}
+    .co .data{padding:16vh max(6vw,calc((100vw - 1160px)/2)) 14vh 6vw}
+    .co .data dl{max-width:620px}
+    .hero h1{font-size:clamp(24px,2.6vw,36px)}
+    .giant{font-size:clamp(120px,14vw,230px)}
+    .msg .tate-copy{font-size:clamp(19px,1.7vw,23px)}
+    .msg .txt{font-size:14px}
+    .band{height:78vh}
+    .band .line{left:var(--gut);font-size:clamp(17px,1.7vw,22px)}
+    .band .t{right:var(--gut)}
+    .svc-head h2{font-size:clamp(38px,3.8vw,56px)}
+    .svc-head{margin-bottom:9vh}
+    .row{column-gap:28px;margin-bottom:12vh}
+    .row .n{font-size:46px}
+    .row h3{font-size:20px;margin-top:20px}
+    .row p{font-size:13.5px}
+    .ct .big{font-size:clamp(44px,5.6vw,84px);margin:5vh 0 4vh}
+    .ct{padding-top:16vh}
+    .ct .tate-mini{right:var(--gut)}
+    .card .cn{font-size:clamp(14px,1.3vw,18px)}
+    .card .who b{font-size:clamp(16px,1.5vw,21px)}
+  }
 </style>
 </head>
 <body>
